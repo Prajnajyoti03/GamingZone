@@ -1,0 +1,114 @@
+/* Reset default margin/padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full height for sticky footer */
+html, body {
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0d0d0d; /* dark gaming background */
+  color: #fff;
+}
+
+/* Flex layout: navbar → main → footer */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Main content flex */
+main {
+  flex: 1;
+  padding-top: 80px; /* navbar overlap */
+}
+
+/* Navbar */
+.navbar {
+  background: #1a1a1a !important; /* dark navbar */
+  border-bottom: 1px solid #333;
+}
+.navbar .nav-link {
+  color: #fff !important;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.navbar .nav-link:hover {
+  color: #00ffea !important; /* neon cyan hover */
+}
+.navbar-brand {
+  font-weight: 700;
+  color: #ff00ff !important; /* neon magenta brand */
+}
+
+/* Footer */
+footer {
+  background: #111;
+  color: #bbb;
+  text-align: center;
+  padding: 15px 0;
+}
+footer p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #ff00ff;
+  border: none;
+  color: #fff;
+}
+.btn-primary:hover {
+  background-color: #e600e6;
+}
+
+.btn-outline-secondary {
+  color: #00ffea;
+  border-color: #00ffea;
+}
+.btn-outline-secondary:hover {
+  background-color: #00ffea;
+  color: #000;
+}
+
+/* Container spacing */
+.container {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+/* Contact form container */
+.contact-section {
+  background: #1a1a1a;          /* dark card */
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 15px rgba(0, 255, 234, 0.3); /* neon glow */
+  max-width: 600px;
+  margin: auto;
+}
+
+/* Form inputs */
+form .form-control {
+  border-radius: 8px;
+  box-shadow: none;
+  border: 1px solid #333;
+  background-color: #0d0d0d;
+  color: #fff;
+}
+form .form-control:focus {
+  border-color: #ff00ff;
+  box-shadow: 0 0 5px rgba(255, 0, 255, 0.5);
+}
+
+/* Make all featured game images the same size */
+.featured-game-img {
+  width: 100%;            
+  height: 250px;          
+  object-fit: cover;      
+  border-radius: 10px;    
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3); 
+}
